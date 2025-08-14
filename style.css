@@ -1,0 +1,23 @@
+div{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    //padding: 200px;
+    
+}
+.yes{
+    background-color: orangered;
+    color: azure;
+    width: 1000px;
+    height: 100px;
+    text-align: center;
+}
+.one{
+    border-left: 5px solid blue;
+    border-right: 5px solid blue;
+    border: 5px solid blue;
+    padding: 10px;
+    width: 80%;
+    margin: 0 auto;
+    
+}
